@@ -1,0 +1,12 @@
+p{
+    color: #6E6E6E;
+    font-size: 15px;
+    font-weight: 500;
+    margin-bottom: 0;
+}
+
+.dialog-heading {
+    display: block !important;
+    width: 100% !important;
+    font-weight: bold;
+  }

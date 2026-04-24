@@ -1,0 +1,158 @@
+<div class="dialog-wrapper">
+    <div mat-dialog-title>
+        <span class="dialog-heading">Image</span>
+        <i mat-dialog-close class="bi bi-x-circle-fill primary-color"></i>
+    </div>
+   <div class="col-lg-12 mb-2">
+               
+                <div class="row row-cols-1 row-cols-xl-5">
+                  <div class="col">
+                    <div class="upload-container">
+                      <input
+                        class="upload-input"
+                        type="file"
+                        (change)="onFileSelected($event)"
+                        accept="image/*"
+                        [hidden]="imageUrl !== ''"
+                      />
+  
+                      <div *ngIf="!imageUrl" class="upload-btn">
+                        <img
+                          src="assets/images/upload_document.png"
+                          alt="upload"
+                        />
+                        <p class="text-primary">Upload</p>
+                      </div>
+  
+                      <button
+                        *ngIf="imageUrl"
+                        class="del-btn"
+                        (click)="removeImage()"
+                      >
+                        <i class="bi bi-x-lg"></i>
+                      </button>
+  
+                      <div *ngIf="imageUrl" class="image-preview">
+                        <img
+                          [src]="imageUrl"
+                          alt="Image Preview"
+                          class="image-preview-img"
+                        />
+                      </div>
+                    </div>
+                  </div>
+  
+                  <div class="col">
+                      <div class="upload-container">
+                        <input
+                          class="upload-input"
+                          type="file"
+                          (change)="onFileSelected1($event)"
+                          accept="image/*"
+                          [hidden]="imageUrl1 !== ''"
+                        />
+    
+                        <div *ngIf="!imageUrl1" class="upload-btn">
+                          <img
+                            src="assets/images/upload_document.png"
+                            alt="upload"
+                          />
+                          <p class="text-primary">Upload</p>
+                        </div>
+    
+                        <button
+                          *ngIf="imageUrl1"
+                          class="del-btn"
+                          (click)="removeImage1()"
+                        >
+                          <i class="bi bi-x-lg"></i>
+                        </button>
+    
+                        <div *ngIf="imageUrl1" class="image-preview">
+                          <img
+                            [src]="imageUrl1"
+                            alt="Image Preview"
+                            class="image-preview-img"
+                          />
+                        </div>
+                      </div>
+                  </div>
+  
+                  <div class="col">
+                      <div class="upload-container">
+                        <input
+                          class="upload-input"
+                          type="file"
+                          (change)="onFileSelected2($event)"
+                          accept="image/*"
+                          [hidden]="imageUrl2 !== ''"
+                        />
+    
+                        <div *ngIf="!imageUrl2" class="upload-btn">
+                          <img
+                            src="assets/images/upload_document.png"
+                            alt="upload"
+                          />
+                          <p class="text-primary">Upload</p>
+                        </div>
+    
+                        <button
+                          *ngIf="imageUrl2"
+                          class="del-btn"
+                          (click)="removeImage2()"
+                        >
+                          <i class="bi bi-x-lg"></i>
+                        </button>
+    
+                        <div *ngIf="imageUrl2" class="image-preview">
+                          <img
+                            [src]="imageUrl2"
+                            alt="Image Preview"
+                            class="image-preview-img"
+                          />
+                        </div>
+                      </div>
+                  </div>
+  
+                  <div class="col">
+                      <div class="upload-container">
+                        <input
+                          class="upload-input"
+                          type="file"
+                          (change)="onFileSelected3($event)"
+                          accept="image/*"
+                          [hidden]="imageUrl3 !== ''"
+                        />
+    
+                        <div *ngIf="!imageUrl3" class="upload-btn">
+                          <img
+                            src="assets/images/upload_document.png"
+                            alt="upload"
+                          />
+                          <p class="text-primary">Upload</p>
+                        </div>
+    
+                        <button
+                          *ngIf="imageUrl3"
+                          class="del-btn"
+                          (click)="removeImage3()"
+                        >
+                          <i class="bi bi-x-lg"></i>
+                        </button>
+    
+                        <div *ngIf="imageUrl3" class="image-preview">
+                          <img
+                            [src]="imageUrl3"
+                            alt="Image Preview"
+                            class="image-preview-img"
+                          />
+                        </div>
+                      </div>
+                  </div>
+  
+                 
+  
+  
+                </div>
+              </div>
+</div>

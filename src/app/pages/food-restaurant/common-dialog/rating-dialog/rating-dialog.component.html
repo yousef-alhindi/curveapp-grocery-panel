@@ -1,0 +1,97 @@
+<div class="dialog-wrapper">
+    <div mat-dialog-title>
+        <span class="dialog-heading">Rating</span>
+        <i mat-dialog-close class="bi bi-x-circle-fill primary-color"></i>
+    </div>
+    <mat-dialog-content class="mat-typography">
+
+        <div class="row">
+            <div class="col-12">
+             
+                <div class="table-responsive" style="border-bottom: 1px dashed gray; padding-bottom: 15px;">
+                    <table class="table star-table table-borderless mb-0" >
+  
+                      <tbody>
+                        <tr *ngFor="let item of ratingItems">
+                          <th>
+                            <label>{{item.name}}</label>
+                          </th>
+                        
+                          <td>
+                            <div class="like-dislike d-flex gap-2 justify-content-end">
+                              <i class="fa fa-thumbs-up" [ngClass]="{'active': item.rating === 'like'}" aria-hidden="true"></i>
+                        
+                              <i class="fa fa-thumbs-down" [ngClass]="{'active': item.rating === 'unlike'}" aria-hidden="true"></i>
+                            </div>
+                          </td>
+                        </tr>
+                        
+
+                        <!-- <tr>
+                          <th>
+                            <label>Item 2</label>
+                          </th>
+  
+                          <td>
+                            <div class="like-dislike d-flex gap-2 justify-content-end">
+                              <i class="fa fa-thumbs-up" aria-hidden="true"></i>
+                              <i class="fa fa-thumbs-down" aria-hidden="true"></i>
+                            </div>
+                          </td>
+                        </tr>
+
+
+                        <tr>
+                            <th>
+                              <label>Item 3</label>
+                            </th>
+    
+                            <td>
+                           
+                            </td>
+                          </tr> -->
+  
+                      </tbody>
+                    </table>
+                </div>
+
+                <div class="table-responsive mt-3">
+                    <table class="table  table-borderless mb-0" >
+  
+                      <tbody>
+                        <tr *ngFor="let item of ratingsData">
+                          <th>
+                            <label class="rest-head">{{item?.restId?.resName}}</label>
+                          </th>
+  
+                          <td >
+                                <div class="star-wrap">
+                                    <ngx-star-rating  [(ngModel)]="item.star" [id]="'rating'" [disabled] ="false"></ngx-star-rating>        
+                                </div>
+                          </td>
+                        </tr> 
+                      </tbody>
+                    </table>
+                </div>
+
+
+
+
+
+            </div>
+        </div>
+    </mat-dialog-content>
+    <mat-dialog-actions>
+        <div class="condition-wrapper">
+            <h6 class="card-subtitle tc" >Review</h6>
+            <div class="condition-text">
+              <p *ngFor="let item of ratingsData">
+                {{item?.review}}
+            </p>
+
+         
+            </div>
+          </div>
+        
+    </mat-dialog-actions>
+</div>

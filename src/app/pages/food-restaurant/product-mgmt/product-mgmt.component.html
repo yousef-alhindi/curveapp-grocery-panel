@@ -1,0 +1,134 @@
+<div class="custom-tabs">
+  <div class="row mt-5">
+    <div class="col-md-6 col-lg-5 col-xl-3 mb-3">
+      <div class="search-input">
+        <input type="text" class="form-control" placeholder="Search..." />
+        <i class="bi bi-search"></i>
+      </div>
+    </div>
+
+    <div class="col-md-6 col-lg-7 col-xl-2 d-flex justify-content-end justify-content-xl-start mb-3">
+      <div class="custom-form-input select-mat">
+        <mat-form-field appearance="outline" class="w-100">
+          <mat-select disableRipple placeholder="Category">
+            <mat-option value="0">Category 1</mat-option>
+            <mat-option value="1">Category 1</mat-option>
+          </mat-select>
+        </mat-form-field>
+
+      </div>
+    </div>
+    <div class="row">
+      <div class=" col-xl-7  align-items-end justify-content-xl-end gap-2 mb-3">
+
+      </div>
+      <div class="row align-items-start" style="justify-content: end;">
+
+
+
+
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="col-lg-6 col-md-6">
+        <div class="from-pnl">
+        <div class="d-flex align-items-center gap-3">
+          <label class="date-label">Form</label>
+          <div class="custom-date date-w res-100">
+            <mat-form-field appearance="outline" class="w-100">
+              <input matInput placeholder="DD/MM/YYYY" [matDatepicker]="picker3" formControlName="fromDate" />
+              <mat-datepicker-toggle matIconSuffix [for]="picker3"></mat-datepicker-toggle>
+              <mat-datepicker #picker3></mat-datepicker>
+            </mat-form-field>
+          </div>
+        </div>
+
+        <div class="d-flex gap-3 align-items-center">
+          <label class="date-label">To</label>
+          <div class="custom-date date-w res-100">
+            <mat-form-field appearance="outline" class="w-100">
+              <input matInput placeholder="DD/MM/YYYY" [matDatepicker]="picker4" formControlName="toDate" />
+              <mat-datepicker-toggle matIconSuffix [for]="picker4"></mat-datepicker-toggle>
+              <mat-datepicker #picker4></mat-datepicker>
+            </mat-form-field>
+          </div>
+          </div>
+
+          <button mat-flat-button color="primary" class="px-5">
+            Apply
+          </button>
+          </div>
+
+        </div>
+
+      
+
+    
+
+    
+
+      <div class="col-lg-6 col-md-6  col-12">
+
+        <button class="btn btn-secondary w-100" (click)="descriptionView('500ms', '500ms')">
+          <div class="d-flex justify-content-between align-items-end">
+            <div>
+              Min Order Value For Free Delivery - 100 KWD
+
+            </div>
+            <div>Delivery Charges - 50 KWD</div>
+
+            <div class="edit">
+              <img src="assets/images/edit_cricle_ic.png" alt="edit" />
+            </div>
+          </div>
+        </button>
+
+      </div>
+
+    </div>
+
+
+
+
+
+
+    <div class="col-12 mt-4">
+      <div class="table-responsive">
+        <table mat-table [dataSource]="dataSource1" class="w-100">
+          <ng-container matColumnDef="s_no">
+            <th mat-header-cell *matHeaderCellDef>Sr.No.</th>
+            <td mat-cell *matCellDef="let element; let i = index;">
+              {{i + 1}}
+            </td>
+          </ng-container>
+
+          <ng-container matColumnDef="package_name">
+            <th mat-header-cell *matHeaderCellDef> Category Name</th>
+            <td mat-cell *matCellDef="let element">
+              {{ element?.package }}
+            </td>
+          </ng-container>
+          <ng-container matColumnDef="duration">
+            <th mat-header-cell *matHeaderCellDef> Sub Category Name </th>
+            <td mat-cell *matCellDef="let element">
+              <u style="color: #33BD8C;" routerLink="/grocery/product-mgmt/sub-category">3 Sub Categories</u>
+
+            </td>
+          </ng-container>
+
+
+
+          <tr mat-header-row *matHeaderRowDef="displayedColumns1; sticky: true"></tr>
+
+          <tr mat-row *matRowDef="let row; columns: displayedColumns1"></tr>
+        </table>
+
+      </div>
+
+      <mat-paginator #MatPaginator1="matPaginator" [pageSizeOptions]="[15, 30, 45]">
+      </mat-paginator>
+
+    </div>
+  </div>
+</div>

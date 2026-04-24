@@ -1,0 +1,18 @@
+.card-title{
+    font-size:20px;
+    font-weight: bold;
+    letter-spacing: 0px;
+    color: #242424;
+    margin-bottom: 0px;
+    display: flex;
+    align-items: center;
+    gap:10px;
+}
+
+
+.bi-arrow-left-short::before {
+    font-size:33px;
+    font-weight: bold!important;
+    color: var(--primary-color);
+    cursor: pointer;
+}
